@@ -1,0 +1,5 @@
+Are you allergic to any medicine?
+
+Yes doctor, penicillin allergy.
+
+Okay, avoid antibiotics without prescription.

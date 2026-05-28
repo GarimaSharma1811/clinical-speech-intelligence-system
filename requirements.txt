@@ -1,0 +1,11 @@
+streamlit
+openai-whisper
+torch
+torchaudio
+spacy
+pandas
+librosa
+soundfile
+fpdf
+jiwer
+pyannote.audio

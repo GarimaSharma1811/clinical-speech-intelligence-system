@@ -1,0 +1,7 @@
+Are you diabetic?
+
+Yes doctor, I take insulin regularly.
+
+What is your sugar level today?
+
+Around 180.
